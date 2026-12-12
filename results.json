@@ -1,0 +1,74 @@
+{
+  "H1": {
+    "n_late": 1070,
+    "n_on_time": 4552,
+    "mean_late": 40.7,
+    "mean_on_time": 6.4,
+    "diff": 34.4,
+    "t": 32.0,
+    "p": 3.277119756486532e-161,
+    "mannwhitney_p": 0.0
+  },
+  "H2": {
+    "table": [
+      [
+        2272,
+        468
+      ],
+      [
+        2242,
+        648
+      ]
+    ],
+    "late_share_1_2": 17.1,
+    "late_share_4_plus": 22.4,
+    "chi2": 24.92,
+    "p": 5.98174426253365e-07
+  },
+  "H3": {
+    "n_30": 688,
+    "n_40plus": 382,
+    "mean_30": 45.9,
+    "mean_40plus": 31.4,
+    "diff": 14.5,
+    "t": 6.68,
+    "p": 4.680773873664172e-11
+  },
+  "H4": {
+    "late_share_winter": 24.0,
+    "late_share_spring": 16.0,
+    "chi2": 45.77,
+    "p": 1.3267743032427371e-11
+  },
+  "cleaning_log": {
+    "raw_rows": 7544,
+    "duplicates_removed": 148,
+    "bad_dates": 0,
+    "dep_missing_text_or_sentinel": 229,
+    "dep_impossible_over_24h": 8,
+    "pax_impossible": 94,
+    "pax_filled": 379,
+    "inbound_recovered": 175,
+    "dep_typo_vs_arrival": 12,
+    "rows_dropped_missing_target": 402,
+    "inbound_still_missing_rot2plus": 2,
+    "dep_delay_over_240_kept": 0,
+    "clean_rows": 6994
+  },
+  "cause_share_pct": {
+    "reactionary": 56.6,
+    "weather": 16.9,
+    "ground_handling": 12.3,
+    "atc_airport": 8.5,
+    "other": 5.7,
+    "none": 0.0
+  },
+  "late_by_rotation_pct": {
+    "1": 15.3,
+    "2": 18.9,
+    "3": 19.2,
+    "4": 19.9,
+    "5": 24.4,
+    "6": 25.0
+  }
+}
